@@ -1,0 +1,40 @@
+name: Playlist Watcher AI
+
+on:
+  schedule:
+    - cron: '30 * * * *'
+  workflow_dispatch:
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install google-genai google-api-python-client python-dotenv requests
+
+      - name: Run playlist watcher
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PLAYLIST_ID: ${{ secrets.PLAYLIST_ID }}
+          OBSIDIAN_VAULT_PATH: .
+          OBSIDIAN_SUBFOLDER: AI活用ナレッジ蓄積/obsidian活用
+          STATE_FILE: seen_videos_ai.json
+          TZ: Asia/Tokyo
+        run: python playlist_watcher_ai.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add seen_videos_ai.json
+          git add "AI活用ナレッジ蓄積/" 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "add new transcripts"
+          git push
