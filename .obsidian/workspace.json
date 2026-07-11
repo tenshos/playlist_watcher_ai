@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ようこそ.md",
+                "file": "AI活用ナレッジ蓄積/未読動画.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ようこそ"
+              "title": "未読動画"
             }
           }
         ]
@@ -201,11 +201,13 @@
   },
   "active": "17969e0b0a43d58b",
   "lastOpenFiles": [
+    "AI活用ナレッジ蓄積/未読動画",
+    "ようこそ.md",
+    "AI活用ナレッジ蓄積/未読動画.md",
     "playlist_watcher_ai.py",
     "AI活用ナレッジ蓄積/obsidian活用",
     "AI活用ナレッジ蓄積",
     "アウトプット/作成マニュアル",
-    "アウトプット",
-    "ようこそ.md"
+    "アウトプット"
   ]
 }

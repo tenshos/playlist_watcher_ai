@@ -12,7 +12,7 @@ YOUTUBE_API_KEY    = os.getenv("YOUTUBE_API_KEY")
 GEMINI_API_KEY     = os.getenv("GEMINI_API_KEY")
 PLAYLIST_ID        = os.getenv("PLAYLIST_ID")
 OBSIDIAN_VAULT     = os.getenv("OBSIDIAN_VAULT_PATH")
-OBSIDIAN_SUBFOLDER = os.getenv("OBSIDIAN_SUBFOLDER", "AI活用ナレッジ蓄積/obsidian活用")
+OBSIDIAN_SUBFOLDER = os.getenv("OBSIDIAN_SUBFOLDER", "AI活用ナレッジ蓄積/未読動画")
 STATE_FILE         = os.getenv("STATE_FILE", "seen_videos_ai.json")
 GEMINI_MODEL       = "gemini-2.5-flash"
 

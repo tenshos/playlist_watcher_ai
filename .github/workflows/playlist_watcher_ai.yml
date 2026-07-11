@@ -25,7 +25,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PLAYLIST_ID: ${{ secrets.PLAYLIST_ID }}
           OBSIDIAN_VAULT_PATH: .
-          OBSIDIAN_SUBFOLDER: AI活用ナレッジ蓄積/obsidian活用
+          OBSIDIAN_SUBFOLDER: AI活用ナレッジ蓄積/未読動画
           STATE_FILE: seen_videos_ai.json
           TZ: Asia/Tokyo
         run: python playlist_watcher_ai.py
